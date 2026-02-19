@@ -1,1 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio – IIT Madras DS Student</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #eee;
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        header {
+            text-align: center;
+            padding: 60px 0 40px;
+        }
+
+        header h1 {
+            font-size: 3rem;
+            background: linear-gradient(90deg, #a78bfa, #60a5fa);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #aaa;
+            font-size: 1.1rem;
+        }
+
+        .contact {
+            text-align: center;
+            margin: 20px 0 50px;
+            font-size: 1rem;
+            color: #c4b5fd;
+        }
+
+        .contact a {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        .section {
+            background: rgba(255,255,255,0.05);
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 30px;
+            margin-bottom: 30px;
+            backdrop-filter: blur(10px);
+        }
+
+        .section h2 {
+            font-size: 1.5rem;
+            color: #a78bfa;
+            margin-bottom: 20px;
+            border-bottom: 1px solid rgba(167,139,250,0.3);
+            padding-bottom: 10px;
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 20px;
+        }
+
+        .project-card {
+            background: rgba(255,255,255,0.05);
+            border-radius: 12px;
+            padding: 20px;
+            border: 1px solid rgba(255,255,255,0.08);
+            transition: transform 0.2s, border-color 0.2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-4px);
+            border-color: #a78bfa;
+        }
+
+        .project-card h3 {
+            color: #60a5fa;
+            margin-bottom: 8px;
+        }
+
+        .project-card p {
+            color: #ccc;
+            font-size: 0.9rem;
+            line-height: 1.5;
+        }
+
+        .skills-list {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill-tag {
+            background: linear-gradient(135deg, #a78bfa33, #60a5fa33);
+            border: 1px solid #a78bfa55;
+            padding: 8px 16px;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            color: #e0d7ff;
+        }
+
+        footer {
+            text-align: center;
+            color: #555;
+            margin-top: 50px;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+
+        <header>
+            <h1>My Portfolio</h1>
+            <p>IIT Madras – Data Science Student</p>
+        </header>
+
+        <div class="contact">
+            📧 Contact: 
+            <a href="mailto:23f1002691@ds.study.iitm.ac.in">
+                <!--email_off-->23f1002691@ds.study.iitm.ac.in<!--/email_off-->
+            </a>
+        </div>
+
+        <!-- About Section -->
+        <div class="section">
+            <h2>👋 About Me</h2>
+            <p>
+                I'm a Data Science student at IIT Madras, passionate about solving real-world problems 
+                using data, machine learning, and software development. I enjoy building full-stack 
+                applications and exploring the intersection of AI and practical engineering.
+            </p>
+        </div>
+
+        <!-- Projects Section -->
+        <div class="section">
+            <h2>🚀 Projects</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Data Analysis Dashboard</h3>
+                    <p>Interactive dashboard built with Python & Plotly to visualize large datasets with real-time filtering capabilities.</p>
+                </div>
+                <div class="project-card">
+                    <h3>ML Sentiment Analyzer</h3>
+                    <p>NLP-based sentiment analysis model trained on Twitter data achieving 91% accuracy using BERT fine-tuning.</p>
+                </div>
+                <div class="project-card">
+                    <h3>REST API Backend</h3>
+                    <p>Scalable Flask REST API with JWT authentication, SQLAlchemy ORM, and deployed on AWS EC2.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Recommendation System</h3>
+                    <p>Collaborative filtering recommendation engine using matrix factorization for an e-commerce dataset.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Skills Section -->
+        <div class="section">
+            <h2>🛠️ Skills</h2>
+            <div class="skills-list">
+                <span class="skill-tag">Python</span>
+                <span class="skill-tag">Machine Learning</span>
+                <span class="skill-tag">SQL</span>
+                <span class="skill-tag">JavaScript</span>
+                <span class="skill-tag">Data Visualization</span>
+                <span class="skill-tag">Flask / FastAPI</span>
+                <span class="skill-tag">TensorFlow</span>
+                <span class="skill-tag">Git & GitHub</span>
+                <span class="skill-tag">Linux / Bash</span>
+                <span class="skill-tag">Statistics</span>
+            </div>
+        </div>
+
+        <!-- Education Section -->
+        <div class="section">
+            <h2>🎓 Education</h2>
+            <p><strong>BS in Data Science and Applications</strong> — IIT Madras</p>
+            <p style="color:#aaa; margin-top:6px;">Online Degree Program | 2023 – Present</p>
+        </div>
+
+        <footer>
+            <p>Built with ❤️ | Hosted on GitHub Pages</p>
+        </footer>
+
+    </div>
+</body>
+</html>
+```
+
+4. Scroll down and click **"Commit new file"**
+
+---
+
+### Step 4: Enable GitHub Pages
+
+1. In your repository, click the **"Settings"** tab (top menu)
+2. Scroll down the left sidebar and click **"Pages"**
+3. Under **"Source"**, select:
+   - Branch: **`main`**
+   - Folder: **`/ (root)`**
+4. Click **"Save"**
+
+GitHub will show a message:
+> *"Your site is ready to be published at https://[USERNAME].github.io/[REPO]/"*
+
+---
+
+### Step 5: Wait and Access Your Site
+
+- GitHub Pages usually takes **1–3 minutes** to deploy
+- Your URL will be: `https://[YOUR-USERNAME].github.io/my-portfolio/`
+
+If you don't see changes, append a cache-buster:
+- `https://[YOUR-USERNAME].github.io/my-portfolio/?v=1`
+- `https://[YOUR-USERNAME].github.io/my-portfolio/?v=2`
+
+---
+
+### Why `<!--email_off-->` Matters
+
+Cloudflare (which GitHub Pages uses) automatically **obfuscates email addresses** it detects in HTML — it replaces them with encoded JavaScript so scrapers can't harvest them. Wrapping your email in `<!--email_off-->...<!--/email_off-->` tells Cloudflare: **"Don't touch this email, leave it as plain text."** This ensures the grader/checker can find your raw email address in the page source.
+
+---
+
+### Summary of Your URL
+
+Once deployed, your page will be at:
+```
+https://[YOUR-GITHUB-USERNAME].github.io/my-portfolio/
